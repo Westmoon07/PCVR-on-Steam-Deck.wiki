@@ -11,5 +11,5 @@ Next goto Steamvr's property's and add the launch command `/home/deck/.local/sha
                                         
 Then go back to ALVR and press Launch Steamvr then you will be sent to a gray void now we will get into installing and playing games 
  
- Instilling and playing games
+ [Installing and playing games](https://github.com/Westmoon07/PCVR-on-Steam-Deck/wiki/Installing-and-playing-games)
  
